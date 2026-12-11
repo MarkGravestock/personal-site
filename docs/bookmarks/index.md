@@ -5,6 +5,16 @@ title: Bookmarks
 
 A collection of useful things I've found on the web.
 
+## December 2026
+
+<div class="grid cards" markdown>
+
+- **[Pretraining Data Can Play a Large Role in Misalignment](posts/2026-12-10-pretraining-data-can-play-a-large-role-in-misalign.md)**
+
+    `#ai` `#llm` · alignment.anthropic.com · 10 Dec
+
+</div>
+
 ## November 2026
 
 <div class="grid cards" markdown>
