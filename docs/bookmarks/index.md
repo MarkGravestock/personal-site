@@ -9,6 +9,14 @@ A collection of useful things I've found on the web.
 
 <div class="grid cards" markdown>
 
+- **[2305.15778](posts/2026-12-25-2305-15778.md)**
+
+    arxiv.org · 25 Dec
+
+- **[Your Agent’s Agent - The JetBrains Blog](posts/2026-12-25-your-agent-s-agent-the-jetbrains-blog.md)**
+
+    blog.jetbrains.com · 25 Dec
+
 - **[Pretraining Data Can Play a Large Role in Misalignment](posts/2026-12-10-pretraining-data-can-play-a-large-role-in-misalign.md)**
 
     `#ai` `#llm` · alignment.anthropic.com · 10 Dec
