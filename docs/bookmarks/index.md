@@ -9,6 +9,18 @@ A collection of useful things I've found on the web.
 
 <div class="grid cards" markdown>
 
+- **[Spec-Driven Development, Google Antigravity and Outbox pattern walk into a bar](posts/2026-12-26-spec-driven-development-google-antigravity-and-out.md)**
+
+    `#events` `#ai-code` · architecture-weekly.com · 26 Dec
+
+- **[CTO Craft Con Keynote: Observability is due for a version change: are you ready for it?](posts/2026-12-26-cto-craft-con-keynote-observability-is-due-for-a-v.md)**
+
+    `#o11y` · speakerdeck.com · 26 Dec
+
+- **[All you need is Wide Events, not “Metrics, Logs and Traces”](posts/2026-12-26-all-you-need-is-wide-events-not-metrics-logs-and-t.md)**
+
+    `#o11y` · isburmistrov.substack.com · 26 Dec
+
 - **[2305.15778](posts/2026-12-25-2305-15778.md)**
 
     arxiv.org · 25 Dec
