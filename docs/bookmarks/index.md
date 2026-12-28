@@ -9,6 +9,10 @@ A collection of useful things I've found on the web.
 
 <div class="grid cards" markdown>
 
+- **[15 Years of Killer Japan Travel Advice in 5 minutes](posts/2026-12-27-15-years-of-killer-japan-travel-advice-in-5-minute.md)**
+
+    `#travel` `#japan` · japanunravelled.substack.com · 27 Dec
+
 - **[Spec-Driven Development, Google Antigravity and Outbox pattern walk into a bar](posts/2026-12-26-spec-driven-development-google-antigravity-and-out.md)**
 
     `#events` `#ai-code` · architecture-weekly.com · 26 Dec
